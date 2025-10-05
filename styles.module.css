@@ -1,0 +1,280 @@
+/* file : styles.module.css */
+/* CSS Module-style file (scoped by import path on this simple demo) */
+:root {
+  --bg: #0f0f12;
+  --panel: #1a1b20;
+  --boton: #7df2ce;
+  --accent: #22e2a1;
+  --accent-2: #1d9b70;
+  --text: white;
+  --muted: #a3abb3;
+  --danger: #ff6b6b;
+}
+
+* {
+  box-sizing: border-box;
+}
+.rsltbd, .rsltbdord {
+  overflow-x: auto;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  font-family: Inter, system-ui, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  color: var(--text);
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.container {
+  flex: 1 0 auto;
+}
+
+.footer {
+  padding: 24px 16px;
+  color: var(--muted);
+  text-align: center;
+  /* Sin bottom, sticky con flex */
+}
+
+p {
+  color: var(--text);
+  text-decoration: none;
+}
+
+/* Banner y encabezados */
+.banner {
+  text-align: center;
+  padding: 16px 16px 0 16px;
+}
+
+/* Centrado horizontal del HR en el banner */
+.banner hr {
+  width: 70%;
+  margin-left: auto;
+  margin-right: auto;
+}
+/* Banner y encabezados */
+
+.bd-sql-do {
+  text-align: center;
+  padding: 16px 16px 0 16px;
+}
+
+.imgsqlqry{
+  text-align: center;
+  padding: 16px 16px 0 16px;
+  border-radius: 25px;
+  height: auto;
+  width: auto;
+  margin-bottom: 30px;
+}
+
+/* Estructura de contenido array y controles */
+.bd-array {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 5px 0;
+  text-align: center;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+
+.ctrls-fltro {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+
+.btn-filtro {
+  background: var(--boton);
+  color: black;
+  height: 40px;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+}
+
+.btn-filtro:hover {
+  background: var(--accent);
+}
+
+.btn-filtro:active {
+  background: var(--accent-2);
+}
+
+/* -- -- -- -- -- -- -- -- -- -- -- -- -- -- --  */
+.bd-data {
+  display: flex;
+  flex-direction: row;
+  text-align: center;
+  justify-content: space-evenly;
+  color: var(--text);
+  border: 1px solid white;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  height: 650px;
+  width: 90%;
+  overflow-x: auto;
+  margin-left: 100px;
+
+}
+
+.cntd-trj {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  color: rgb(243, 9, 9);
+  border: 1px solid white;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  height-max: 650px;
+  width: 33%;
+  margin: 10px 5px;
+}
+
+.cntd-trj hr {
+  width: 90%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cntd-trj:first-child {
+  margin-left: 10px;
+}
+
+.cntd-trj:last-child {
+  margin-right: 10px;
+}
+
+.txt-title {
+  text-align: center;
+  margin: 0px 0;
+}
+
+.tbl-a,
+.tbl-b,
+.sql-join {
+  display: flex;
+  color: var(--text);
+  border: 1px solid white;
+  border-radius: 8px;
+  width: 33%;
+  margin: 10px;
+}
+
+.trj-info-a,
+.trj-sql,
+.trj-info-b {
+  list-style-type: none;
+  margin: 5px;
+  overflow-y: auto;
+  text-align: left;
+}
+
+.cntd-trj-sql,
+.sql-join {
+  justify-content: flex-start;
+  padding: 0px 10px;
+  text-align: left;
+  margin: 10px 0;
+}
+
+.trj-sql {
+  justify-content: flex-start;
+  text-align: left;
+  margin: 10px;
+}
+
+.bd-resultados {
+  justify-content: flex-start;
+  text-align: left;
+  margin: 10px;
+}
+
+.tbl-a li,
+.tbl-b li {
+text-align: left;
+}
+
+.cntd-trj p,
+.cntd-trj .trj-sql {
+  font-size: 18px;
+  text-align: center;
+  color: var(--text);
+  margin: 0px 10px;
+  padding: 0px 10px;
+}
+
+.text-data-bd{
+  font-size: 18px;
+  text-align: left !important;
+  margin: 0px 10px;
+  padding: 0px 10px;
+}
+
+.bd-select-sql{
+  font-size: 18px;
+  text-align: center !important;
+  color: white;
+  margin: 0px 10px;
+  padding: 0px 10px;
+}
+
+.clleysqlexamp {
+  list-style: none;
+  top: -10px;
+  margin: 0px 10px;
+  padding: 0px 0px;
+}
+
+.rsltbd, .rsltbdord {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  color: var(--text);
+  /* list-style: none; */
+  text-align: center;
+  border: 1px solid white;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  height: auto;
+  width: 49%;
+  margin: 5px 5px
+  }
+
+  .rsltbd hr, .rsltbdord hr {
+    width: 65%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+.rsltbd li, .rsltbdord li {
+  text-align: left;
+  margin: 0px 30px;
+  padding: 0px 5px;
+}

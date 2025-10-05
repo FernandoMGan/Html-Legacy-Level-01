@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Joins SQL - Autos Argentina</title>
+    <meta name="description" content="Visualiza los diferentes tipos de JOIN en SQL con ejemplos prácticos usando datos de autos comercializados en Argentina.">
+    <link rel="stylesheet" href="styles.module.css">
+</head>
+<body>
+    <header> 
+        <div class="banner">
+            <h1>Tipos de Consultas Sql - Dev in HTML, CSS, JS ( Level 01 - Legacy ) </h1>
+            <hr>
+            <h3 style="margin: 1px;">Level 01 - Legacy ( Tablas en constantes, data local, know how in front )</h3>
+            <h3 style="margin: 1px;">Level 02 - React y Express ( Tablas en json, data en back-end sobre json )</h3>
+            <h3 style="margin: 1px;">Level 03 - React y Express ( Tablas en Mongo DB, data en back-end sobre Mongoose )</h3>
+            <h3 style="margin: 1px;">Level 04 - React y Next Js ( Tablas en Sql, data en back-end sobre bd en vercel )</h3>
+            <hr>
+            <br>
+        </div>
+    </header>
+
+    <main class="contenido">
+        <section >
+            <div class="bd-data">
+                <br>
+                <div class="cntd-trj">
+                    <div class="txt-title"><h3>Marcas ( Tabla A )</h3><hr></div>
+                    <ul id="cntd-tab-a" class="trj-a text-data-bd"> Aqui debemos rellenar con el contenido de la tabla A <br> Si ves este mensaje es porque por error de CORS no se estan pudiendo cargar los datos, debes montar este Desarrollo en un servidor o verlo con Live Server desde Visual Studio Code o Equivalente. </ul>
+                </div>
+                <div class="cntd-trj">
+                    <div class="txt-title"><h3>Query Sql</h3><hr></div>
+                    <p id="msgtypequerysql">En esta demo educativa, exploramos los diferentes tipos de JOIN en SQL utilizando datos de autos comercializados en Argentina. <br> Cada botón representa un tipo de JOIN y al hacer clic, se mostrará una imagen ilustrativa del resultado de esa consulta.</p>
+                    <br>
+                    <hr>
+                    <div id="imgsql" class="imgsqlqry"><img src="./src/assets/SqlQueryInicial.jpg" alt="Inicial Sin Seleccion" height="250" width="300"></div>
+                    <div class="bdleysql">
+                        <ul id="leysqlexamp" class="clleysqlexamp">
+                            <li>aqui ira un ejemplo de sql para la query elegida</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="cntd-trj">
+                    <div class="txt-title"><h3>Modelos ( Tabla B )</h3><hr></div>
+                    <ul id="cntd-tab-b" class="trj-a text-data-bd"> Aqui debemos rellenar con el contenido de la tabla B <br> Si ves este mensaje es porque por error de CORS no se estan pudiendo cargar los datos, debes montar este Desarrollo en un servidor o verlo con Live Server desde Visual Studio Code o Equivalente. </ul>
+                </div>
+            </div>
+        </section>
+        <section class="controls">
+            <div class="ctrls-fltro">
+                <button class="btn-filtro" id="btninner">Inner Join</button>
+                <button class="btn-filtro" id="btnleft">Left Join</button>
+                <button class="btn-filtro" id="btnright">Right Join</button>
+                <button class="btn-filtro" id="btnfull">Full Join</button>
+                <button class="btn-filtro" id="btncross">Cross Join</button>
+                <button class="btn-filtro" id="btnunion">Union Join</button>
+                <button class="btn-filtro" id="btnin">IN Join</button>
+                <button class="btn-filtro" id="btnnotin">NOT IN Join</button>
+            </div>
+        </section>
+    </main>
+    <section class="bd-resultados">
+        <div class="bd-sql-do">
+            <h2>Resultados de busqueda la seleccionada</h2>
+        </div>
+        <div class="bd-data">
+            <div class="rsltbd">
+                <h2>Resultado del Select sin Ordenar</h2>
+                <hr>
+                <div id="bdrslt">
+                    <ul>
+                        <li>Aqui se encontrara el resultado del join sin ordenar</li>
+                    </ul>
+                </div>            
+            </div>
+            <div class="rsltbdord">
+                <h2>Resultado del Select Ordenado</h2>
+                <hr>
+                <div id="bdrsltord">
+                    <ul>
+                        <li>Aqui se encontrara el resultado del join ordenado con el metodo burbuja de menor a mayor</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <small>2025 Bpo Change de Fernando Martin Gan - fmgsch@gmail.com</small>
+    </footer>
+
+    <script type="module" src="src/main.js"></script>
+</body>
+</html>
+
+
